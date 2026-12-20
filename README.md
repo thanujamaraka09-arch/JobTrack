@@ -15,19 +15,19 @@ JobTrack is a MERN stack web application that helps users manage and track their
 
 ## Technologies Used
 
-**Frontend**
+### Frontend
 - React.js
 - CSS
 - JavaScript
 - Vite
 
-**Backend**
+### Backend
 - Node.js
 - Express.js
 - MongoDB
 - Mongoose
 
-**Tools**
+### Tools
 - Visual Studio Code
 - Code0 / CodeZero VS Code Extension
 - Git and GitHub
@@ -50,6 +50,8 @@ JobTrack/
 │   │   ├── App.css
 │   │   └── main.jsx
 │   └── package.json
+├── screenshots/
+│   └── JobTrack_Project.png
 ├── .gitignore
 └── README.md
 ```
@@ -131,6 +133,10 @@ The backend API was tested manually using Postman.
 | GET – Verify deletion | 200 OK |
 
 The newly created test job was successfully deleted and was no longer present in the subsequent GET response.
+
+## Project Screenshot
+
+![JobTrack Application](screenshots/JobTrack_Project.png)
 
 ## Author
 
